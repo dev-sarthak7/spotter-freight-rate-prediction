@@ -1,0 +1,55 @@
+model,fold,scope,MAE,MAPE_%,RMSE
+1. equipment median $/mile,test 2025-05..2025-07,all rows,206.146,11.006,654.18
+1. equipment median $/mile,test 2025-05..2025-07,clean rows,155.043,8.989,213.996
+2. lane median $/mile,test 2025-05..2025-07,all rows,206.586,8.822,679.746
+2. lane median $/mile,test 2025-05..2025-07,clean rows,155.404,6.753,269.824
+"3. naive LightGBM (all columns, raw labels)",test 2025-05..2025-07,all rows,163.421,7.13,654.64
+"3. naive LightGBM (all columns, raw labels)",test 2025-05..2025-07,clean rows,111.799,4.974,202.98
+"4. LightGBM cleaned, stable features",test 2025-05..2025-07,all rows,193.653,7.771,661.066
+"4. LightGBM cleaned, stable features",test 2025-05..2025-07,clean rows,142.281,5.701,207.657
+5. FINAL: #4 + recency weighting,test 2025-05..2025-07,all rows,185.634,7.458,658.293
+5. FINAL: #4 + recency weighting,test 2025-05..2025-07,clean rows,134.16,5.377,200.144
+1. equipment median $/mile,test 2025-07..2025-09,all rows,222.824,10.106,662.942
+1. equipment median $/mile,test 2025-07..2025-09,clean rows,172.678,7.965,256.596
+2. lane median $/mile,test 2025-07..2025-09,all rows,153.79,6.529,646.587
+2. lane median $/mile,test 2025-07..2025-09,clean rows,102.82,4.33,183.886
+"3. naive LightGBM (all columns, raw labels)",test 2025-07..2025-09,all rows,142.185,6.202,636.742
+"3. naive LightGBM (all columns, raw labels)",test 2025-07..2025-09,clean rows,91.003,4.013,150.019
+"4. LightGBM cleaned, stable features",test 2025-07..2025-09,all rows,105.949,4.524,623.692
+"4. LightGBM cleaned, stable features",test 2025-07..2025-09,clean rows,54.27,2.271,83.551
+5. FINAL: #4 + recency weighting,test 2025-07..2025-09,all rows,105.319,4.527,622.092
+5. FINAL: #4 + recency weighting,test 2025-07..2025-09,clean rows,53.636,2.254,81.559
+1. equipment median $/mile,test 2025-09..2025-11,all rows,229.076,10.488,670.646
+1. equipment median $/mile,test 2025-09..2025-11,clean rows,175.084,8.091,258.136
+2. lane median $/mile,test 2025-09..2025-11,all rows,143.787,6.261,642.747
+2. lane median $/mile,test 2025-09..2025-11,clean rows,88.293,3.767,135.053
+"3. naive LightGBM (all columns, raw labels)",test 2025-09..2025-11,all rows,166.434,7.265,652.468
+"3. naive LightGBM (all columns, raw labels)",test 2025-09..2025-11,clean rows,111.366,4.851,158.412
+"4. LightGBM cleaned, stable features",test 2025-09..2025-11,all rows,99.442,4.404,630.93
+"4. LightGBM cleaned, stable features",test 2025-09..2025-11,clean rows,43.454,1.89,64.189
+5. FINAL: #4 + recency weighting,test 2025-09..2025-11,all rows,97.313,4.331,629.743
+5. FINAL: #4 + recency weighting,test 2025-09..2025-11,clean rows,41.289,1.797,61.084
+"3. naive LightGBM (all columns, raw labels)",unseen cities #1,all rows,198.466,7.805,694.579
+"3. naive LightGBM (all columns, raw labels)",unseen cities #1,clean rows,141.414,5.47,201.393
+5. FINAL: #4 + recency weighting,unseen cities #1,all rows,105.292,4.547,661.729
+5. FINAL: #4 + recency weighting,unseen cities #1,clean rows,46.495,2.029,68.815
+"3. naive LightGBM (all columns, raw labels)",unseen cities #2,all rows,234.404,10.059,584.046
+"3. naive LightGBM (all columns, raw labels)",unseen cities #2,clean rows,185.652,6.875,280.214
+5. FINAL: #4 + recency weighting,unseen cities #2,all rows,103.308,5.686,513.693
+5. FINAL: #4 + recency weighting,unseen cities #2,clean rows,51.467,2.162,76.003
+"3. naive LightGBM (all columns, raw labels)",unseen cities #3,all rows,201.526,7.654,707.438
+"3. naive LightGBM (all columns, raw labels)",unseen cities #3,clean rows,141.793,5.309,212.954
+5. FINAL: #4 + recency weighting,unseen cities #3,all rows,110.031,4.543,670.484
+5. FINAL: #4 + recency weighting,unseen cities #3,clean rows,48.756,2.058,73.154
+"3. naive LightGBM (all columns, raw labels)",random k-fold #1,all rows,131.441,6.106,567.069
+"3. naive LightGBM (all columns, raw labels)",random k-fold #1,clean rows,85.206,3.791,139.286
+5. FINAL: #4 + recency weighting,random k-fold #1,all rows,115.414,5.28,557.953
+5. FINAL: #4 + recency weighting,random k-fold #1,clean rows,69.017,2.949,104.514
+"3. naive LightGBM (all columns, raw labels)",random k-fold #2,all rows,135.192,6.198,631.896
+"3. naive LightGBM (all columns, raw labels)",random k-fold #2,clean rows,83.423,3.728,155.065
+5. FINAL: #4 + recency weighting,random k-fold #2,all rows,120.689,5.396,626.193
+5. FINAL: #4 + recency weighting,random k-fold #2,clean rows,68.642,2.902,127.952
+"3. naive LightGBM (all columns, raw labels)",random k-fold #3,all rows,133.17,5.935,609.367
+"3. naive LightGBM (all columns, raw labels)",random k-fold #3,clean rows,83.853,3.69,134.79
+5. FINAL: #4 + recency weighting,random k-fold #3,all rows,118.171,5.192,601.654
+5. FINAL: #4 + recency weighting,random k-fold #3,clean rows,68.71,2.926,99.65
